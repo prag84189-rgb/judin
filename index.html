@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ADIT.VISUAL | Videography Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">FIRLY<span>.VISUAL</span></div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+    <div class="hero-content">
+        <div class="tag">VIDEO EDITOR & VISUAL CREATOR</div>
+
+        <h1>
+            CAPTURE THE<br>
+            <span>MOMENT.</span><br>
+            CREATE THE STORY.
+        </h1>
+
+        <p>
+            Halo! Saya seorang kreator visual yang berfokus
+            pada videografi, video editing, cinematic video,
+            dan motion graphics. Saya mengubah setiap momen
+            menjadi sebuah karya visual yang menarik.
+        </p>
+
+        <div class="buttons">
+            <a href="#project" class="btn primary">EXPLORE PROJECT</a>
+            <a href="#contact" class="btn">CONTACT ME</a>
+        </div>
+    </div>
+
+    <!-- FOTO PROFIL -->
+    <div class="hero-profile">
+        <div class="profile-circle">
+            <img src="pp.JPG" alt="firly">
+        </div>
+        <div class="profile-glow"></div>
+    </div>
+
+</header>
+
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+
+    <div class="section-title">
+        <small>GET TO KNOW ME</small>
+        <h2>ABOUT <span>ME</span></h2>
+    </div>
+
+    <div class="about">
+
+        <div class="about-img"></div>
+
+        <div class="about-text">
+            <h2>Visual Creator <span>& Video Editor</span></h2>
+
+            <p>
+                Perkenalkan, nama saya Adit. Saya merupakan
+                seorang pelajar yang memiliki ketertarikan
+                di bidang videografi dan desain komunikasi visual.
+
+                Saya senang mengeksplorasi teknik pengambilan
+                gambar, storytelling, color grading, transisi,
+                dan editing video untuk menghasilkan karya
+                yang memiliki karakter tersendiri.
+            </p>
+
+            <div class="about-info">
+                <div><span>NAME :</span> Firly Ardiyansyah</div>
+                <div><span>DIVISION :</span> Videography</div>
+                <div><span>FOCUS :</span> Video Editing & Cinematic</div>
+                <div><span>STATUS :</span> Student / Creative Enthusiast</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project" class="reveal">
+
+    <div class="section-title">
+        <small>MY CREATIVE WORKS</small>
+        <h2>MY <span>PROJECTS</span></h2>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" onclick="filterProject('all',this)">All</button>
+        <button class="filter-btn" onclick="filterProject('cinematic',this)">Cinematic</button>
+        <button class="filter-btn" onclick="filterProject('event',this)">Event</button>
+        <button class="filter-btn" onclick="filterProject('editing',this)">Video Editing</button>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card" data-category="cinematic">
+            <div class="project-img">
+                <img src="pr1.png" alt="Nature Cinematic">
+            </div>
+            <div class="project-content">
+                <small>CINEMATIC VIDEO</small>
+                <h3>Nature Cinematic</h3>
+                <p>Visual alam dengan camera movement dan color grading.</p>
+                <a href="#" class="project-link">VIEW PROJECT ↗</a>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="event">
+            <div class="project-img">
+                <img src="pr2.png" alt="Event Highlight">
+            </div>
+            <div class="project-content">
+                <small>EVENT DOCUMENTATION</small>
+                <h3>Event Highlight</h3>
+                <p>Dokumentasi acara dalam bentuk video highlight.</p>
+                <a href="#" class="project-link">VIEW PROJECT ↗</a>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="editing">
+            <div class="project-img">
+                <img src="pr3.png" alt="Creative Editing">
+            </div>
+            <div class="project-content">
+                <small>VIDEO EDITING</small>
+                <h3>Creative Editing</h3>
+                <p>Eksplorasi transisi, sound design, dan visual effects.</p>
+                <a href="#" class="project-link">VIEW PROJECT ↗</a>
+            </div>
+        </div>
+
+        
+
+    </div>
+</section>
+
+<!-- SOFTWARE -->
+<section id="software" class="reveal">
+
+    <div class="section-title">
+        <small>TOOLS & APPLICATIONS</small>
+        <h2>SOFTWARE I <span>USE</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-icon">🎬</div>
+            <h3>Adobe Premiere Pro</h3>
+            <p>Video Editing</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">✨</div>
+            <h3>After Effects</h3>
+            <p>Motion Graphics & VFX</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>DaVinci Resolve</h3>
+            <p>Color Grading</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">📱</div>
+            <h3>CapCut</h3>
+            <p>Mobile Video Editing</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="reveal">
+
+    <div class="section-title">
+        <small>WHAT I DO</small>
+        <h2>MY <span>EXPERTISE</span></h2>
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="skill-icon">📹</div>
+            <h3>Videography</h3>
+            <p>Mengambil gambar video dengan memperhatikan komposisi, angle, lighting, dan camera movement.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="skill-icon">🎞️</div>
+            <h3>Video Editing</h3>
+            <p>Menyusun footage, transisi, audio, dan storytelling menjadi video menarik.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="skill-icon">⚡</div>
+            <h3>Motion Graphics</h3>
+            <p>Membuat animasi grafis, typography, dan elemen visual.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+
+    <div class="contact-box">
+        <small class="tag">LET'S WORK TOGETHER</small>
+
+        <h2>HAVE A CREATIVE IDEA?</h2>
+
+        <p>Mari berkolaborasi dan ciptakan karya visual yang menarik.</p>
+
+        <a href="https://instagram.com/" target="_blank" class="btn primary">
+            CONTACT ME ↗
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 ADIT.VISUAL — VIDEO EDITOR & VISUAL CREATOR
+    <br><br>
+    Designed with creativity.
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
